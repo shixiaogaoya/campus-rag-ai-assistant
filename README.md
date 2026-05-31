@@ -69,8 +69,8 @@
 #### 1. 克隆项目
 
 ```bash
-git clone https://github.com/shixiaogaoya/campus-rag-assistant.git
-cd campus-rag-assistant
+git clone https://github.com/shixiaogaoya/campus-rag-ai-assistant.git
+cd campus-rag-ai-assistant
 ```
 
 #### 2. 启动后端
@@ -140,7 +140,7 @@ npm run dev
 ### 项目结构
 
 ```
-campus-rag-assistant/
+campus-rag-ai-assistant/
 ├── backend/                    # FastAPI 后端
 │   ├── app/
 │   │   ├── main.py            # 接口入口（上传、列表、问答）
@@ -469,7 +469,7 @@ def cosine_similarity(left: Counter[str], right: Counter[str]) -> float:
 
 如有问题或建议，欢迎通过以下方式联系：
 
-- 提交 [Issue](https://github.com/shixiaogaoya/campus-rag-assistant/issues)
+- 提交 [Issue](https://github.com/shixiaogaoya/campus-rag-ai-assistant/issues)
 
 ---
 
