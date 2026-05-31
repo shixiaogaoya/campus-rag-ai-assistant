@@ -232,8 +232,8 @@ AI_MODEL=deepseek-v4-pro
 ```
 
 **支持的模型**：
-- DeepSeek Chat
-- OpenAI GPT-3.5/4
+- DeepSeek 系列模型
+- OpenAI GPT 系列模型
 - 任何 OpenAI-compatible API（如 Azure OpenAI、本地 Ollama 等渠道api）
 
 ---
@@ -465,13 +465,6 @@ def cosine_similarity(left: Counter[str], right: Counter[str]) -> float:
 
 ---
 
-## 📧 联系方式
-
-如有问题或建议，欢迎通过以下方式联系：
-
-- 提交 [Issue](https://github.com/shixiaogaoya/campus-rag-ai-assistant/issues)
-
----
 
 <div align="center">
 
